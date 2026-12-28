@@ -106,6 +106,22 @@
   /* Footer */
   footer { text-align: center; padding: 36px 20px 40px; color: var(--muted); font-size: .88rem; }
   footer .fname { color: var(--green); font-size: 1.05rem; font-weight: 700; letter-spacing: .5px; }
+  body { overflow-x: hidden; }
+  @media (max-width: 768px) {
+    .hero { padding: 44px 16px 100px; }
+    .hero p { font-size: .95rem; }
+    main { margin-top: -44px; }
+    .grid { grid-template-columns: 1fr; gap: 20px; max-width: 440px; margin: 0 auto; }
+    .card { padding: 24px 18px 22px; }
+    .qr img, .qr table { width: 180px; height: 180px; }
+    .section-title { font-size: 1.2rem; }
+    .loc-card { padding: 22px 18px; }
+  }
+  @media (max-width: 380px) {
+    .logo-card { padding: 16px 18px; }
+    .qr img, .qr table { width: 160px; height: 160px; }
+    .btn, .loc-btn { width: 100%; justify-content: center; }
+  }
 </style>
 </head>
 <body>
@@ -130,8 +146,10 @@
     .loc-card .addr { margin: 0 auto 18px; max-width: 560px; color: var(--muted); line-height: 1.6; }
     .loc-btn { display: inline-flex; align-items: center; gap: 8px; padding: 12px 26px; border-radius: 999px; background: var(--green); color: #fff; text-decoration: none; font-weight: 600; font-size: .95rem; }
     .loc-btn:hover { background: var(--green-deep); }
+    .loc-pin svg { width: 64px; height: 64px; display: block; margin: 0 auto 12px; }
   </style>
   <div class="loc-card">
+    <a class="loc-pin" href="https://maps.app.goo.gl/m1yF8Ui5353Cngck6" target="_blank" rel="noopener" aria-label="Google Maps"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7z" fill="#EA4335"/><circle cx="12" cy="9" r="2.6" fill="#fff"/></svg></a>
     <h2>আমাদের অবস্থান</h2>
     <p class="addr">Shop No. 76, 19 Bechram Dawri Road, Begum Bazar, Shahi Mosque, Dhaka-1100</p>
     <a class="loc-btn" href="https://maps.app.goo.gl/m1yF8Ui5353Cngck6" target="_blank" rel="noopener">Google Maps-এ খুলুন</a>
